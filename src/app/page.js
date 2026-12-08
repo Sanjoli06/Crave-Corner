@@ -10,7 +10,7 @@ export default function Home() {
           <p><Link href="/meals/share">Share Meal</Link></p>
           <p><Link href="/community">Community</Link></p>
           {/*<p>*/}
-          {/*    <Link href={`/meals/share/${slug}`}>Meal Details</Link>*/}
+          {/*    <Link href={`/meals/${slug}`}>Meal Details</Link>*/}
           {/*</p>*/}
 
       </main>
