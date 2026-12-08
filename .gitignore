@@ -42,5 +42,4 @@ next-env.d.ts
 
 .env
 
-/src/app/meals
-/src/app/community
+.idea/
