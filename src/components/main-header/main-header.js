@@ -1,8 +1,11 @@
 import Link from "next/link";
 import classes from "./main-header.module.css";
 import logoImg from "@/assets/logo.png";
+import MainHeaderBackground from "./main-header-background";
 export default function MainHeader() {
     return (
+        <>
+            <MainHeaderBackground/>
         <header className={classes.header}>
             <Link className={classes.logo} href="/">
                 <img src={logoImg.src} alt="A plate with food on it"/>
@@ -20,5 +23,6 @@ export default function MainHeader() {
                 </ul>
             </nav>
         </header>
+        </>
     )
 }
