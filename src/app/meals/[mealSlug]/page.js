@@ -2,17 +2,16 @@ import {Suspense} from "react";
 import classes from './page.module.css'
 import Image from "next/image";
 import {getMeal} from "../../lib/meals";
-import NotFound from "../../not-found";
+import {notFound} from "next/navigation";
 
 async function MealDetails({params}){
     const {mealSlug} = await params;
     const meal = getMeal(mealSlug);
 
     if (!meal) {
-        NotFound();
+       notFound();
     }
-
-    meal.instructions = meal.instructions.replace(/\n/g, '<br/>');
+    meal.instructions = meal.instructions.replace(/\n/g, '<br />');
     return (
         <>
             <header className={classes.header}>
