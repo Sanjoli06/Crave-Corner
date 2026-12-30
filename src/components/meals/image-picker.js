@@ -17,6 +17,18 @@ export default function ImagePicker ({label,name}){
             return;
         }
 
+        // why onload is written before reading?
+        //
+        //     Because onload = ... doesn't run anything. It only tells the reader what to do later, when the reading is finished.
+        //
+        // Think of ordering food by phone:
+        //
+        //     You give your number: "Call me when it's ready." → onload = ...
+        // The kitchen starts cooking. → readAsDataURL(file)
+        // The food is ready, so they call you. → the onload function runs
+        //
+        // You give your number before the cooking starts, so they can reach you when it's done.
+
         const fileReader = new FileReader();
         fileReader.onload=()=>{
             setPickedImage(fileReader.result);
